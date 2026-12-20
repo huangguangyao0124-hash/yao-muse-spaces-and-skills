@@ -1,0 +1,11 @@
+name: "phone_wallpaper_reference"
+title: "Phone Wallpaper From a Reference"
+description: "Turn a reference image into sharp full frame phone wallpapers at the target resolution, matching an approved subject proportion and keeping background detail clean."
+category: "Media"
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  history:
+    - date: "2026-12-16"
+      change: "Created after repeated wallpaper corrections for blur bars, striped extended backgrounds, soft backgrounds from cropped panels, and variants that changed pose instead of outfit."

@@ -1,0 +1,5 @@
+name: "muse_video_prompt_library"
+title: "Muse Video Prompt Library"
+description: "Look up proven Muse video prompt patterns from a local 205-prompt library and adapt them for Douyin and Xiaohongshu videos before generating."
+category: "Media"
+include_in_prompt: false

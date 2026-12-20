@@ -1,0 +1,14 @@
+name: "social_reach_restriction_check"
+title: "Social Reach Restriction Check"
+description: "Diagnose whether a social post is reach restricted from creator backend evidence, find a duplicate content cause, and handle the appeal without guessing from the public page."
+category: "Business"
+include_in_prompt: false
+amends:
+  skill: social_content_performance
+  reviewed_revision: be769900846b16cadbdbfc9773a542531a3118ad2b1fd3cf11b6c196d02000ec
+skill_improvement:
+  managed: true
+  status: active
+  history:
+    - date: "2026-12-18"
+      change: "Created after a post was judged not restricted from its public page, then the creator backend showed reduced traffic for high similarity to another account, traced to a quoted line copied from a reference seen the day before."

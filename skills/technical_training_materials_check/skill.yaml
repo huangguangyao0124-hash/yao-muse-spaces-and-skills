@@ -1,0 +1,14 @@
+name: "technical_training_materials_check"
+title: "Technical Training Materials Check"
+description: "Check training packs built from source documents for audience and main versus auxiliary deliverables, accurate technical figures matched to the real tools, and phone friendly single file delivery."
+category: "Work and knowledge"
+include_in_prompt: false
+amends:
+  skill: documents
+  reviewed_revision: 9c4d760546c4ca184546046243d171a69a461128844905a4cc88ca4c4bac0ea5
+skill_improvement:
+  managed: true
+  status: active
+  history:
+    - date: "2026-12-19"
+      change: "Created after a training pack inverted the main live retraining deck and the auxiliary self study files, shipped self drawn measuring tool figures with a wrong caliper reading and the wrong torque tool, and arrived as a zip the user could not open on a phone."

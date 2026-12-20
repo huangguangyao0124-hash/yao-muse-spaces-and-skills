@@ -1,0 +1,5 @@
+name: "batch_video_generation"
+title: "Batch Video Generation Plugin"
+description: "Turn a one-line story into a batch of 10-second video shots: split storyboard, lock a style anchor verbatim into every prompt, relay tail frames, draw multiple takes per shot, check joins, and stitch the final cut."
+category: "Media"
+include_in_prompt: false

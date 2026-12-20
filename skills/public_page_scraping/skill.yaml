@@ -1,0 +1,5 @@
+name: "public_page_scraping"
+title: "Public Page Scraping with Scrapling"
+description: "Parse public web pages into clean tables with the locally installed Scrapling parser for competitor, selection and hotspot research."
+category: "Work and knowledge"
+include_in_prompt: false

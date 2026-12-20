@@ -1,0 +1,15 @@
+name: "generated_video_segments"
+title: "Generated Video in Segments"
+description: "Build a generated video in segments at the current single clip length limit, settle narration and quota before generating, and verify the joins, sound and total duration before delivering."
+category: "Media"
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  history:
+    - date: "2026-12-15"
+      change: "Created after a naively spliced two-clip video was rejected for a visible join, and the next project reversed the continuity requirement, showing the mode must be settled per project."
+    - date: "2026-12-16"
+      change: "Tightened after a crossfaded seamless extension showed ghosting at the join and was replaced by a single clip. No blends at seamless joins, check frames across the join, offer the single clip early."
+    - date: "2026-12-19"
+      change: "Updated after single clip generation reached thirty seconds, a segment shipped without its scripted narration and was regenerated before the user chose to dub it later, and a rolling quota blocked later segments that were handed off for generation elsewhere and stitched on return."

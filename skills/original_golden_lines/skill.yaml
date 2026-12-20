@@ -1,0 +1,11 @@
+name: "original_golden_lines"
+title: "Original Golden Lines"
+description: "Write short quotable lines for essay and social topics at the quality of an example the user supplies, without cloning its sentence frame or borrowing its wording."
+category: "Writing"
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  history:
+    - date: "2026-12-18"
+      change: "Created after an example line was first answered with generic broken line verse, then cloned as a sentence frame across ten topics, and the user corrected both rounds."

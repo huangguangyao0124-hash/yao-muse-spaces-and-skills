@@ -1,0 +1,16 @@
+name: "social_publishing_surface_check"
+title: "Social Publishing Surface Check"
+description: "Check that every part of a delegated or scheduled social post can actually be done on the surface that will publish it, confirm the session before reporting it dropped, and make copy ready listing packages self contained."
+category: "Business"
+include_in_prompt: false
+amends:
+  skill: social_publishing
+  reviewed_revision: 402987ca7d0be1b2dda784307ed8840883236c6039ed1eef283fa2cb9b404cb7
+skill_improvement:
+  managed: true
+  status: active
+  history:
+    - date: "2026-12-16"
+      change: "Created after a delegated web post went out without its product attachment and pinned comment, and attaching it next time was promised before anyone checked the web surface could do it."
+    - date: "2026-12-18"
+      change: "Added session recheck after a single login redirect was reported as expiry while the session was intact, and self contained copy blocks after an auto delivery text omitted its link, which sat only in a separate card."

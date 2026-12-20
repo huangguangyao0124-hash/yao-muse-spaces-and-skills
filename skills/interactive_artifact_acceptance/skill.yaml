@@ -1,0 +1,11 @@
+name: "interactive_artifact_acceptance"
+title: "Interactive Artifact Acceptance"
+description: "Build or revise an interactive Space or web app by testing its core actions end to end before delivery, especially when it imitates a named reference product."
+category: "Creation"
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  history:
+    - date: "2026-12-19"
+      change: "Created after several Spaces shipped looking finished while core actions failed in use, including mentions that did not wake members, immovable overlapping nodes, storyboard images that would not open, and an input box that edited text instead of starting a real session."
